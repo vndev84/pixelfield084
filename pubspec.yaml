@@ -1,0 +1,64 @@
+name: pixelfield
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Generate code library - for data classes more organized
+  freezed: ^3.0.6
+  json_annotation: ^4.9.0
+  freezed_annotation: ^3.0.0
+
+  # Utils
+  flutter_screenutil: ^5.9.0 # For adaptive screen
+  flutter_svg: ^2.0.10+1 # To show svg images
+  flutter_easyloading: ^3.0.5 # For data loading animation
+  flutter_gen: ^5.12.0 # Generate assets path into string to avoid miss match
+  connectivity_plus: ^6.1.4 # To check internet connection
+  google_fonts: ^6.3.2
+  dynamic_height_grid_view: ^0.0.4
+
+  # Routing
+  auto_route: ^10.2.0
+
+  # State management library
+  flutter_bloc: ^9.1.1
+
+  # Local database:
+  hive_ce: ^2.15.1
+  hive_ce_flutter: ^2.3.3
+
+  # Dependencies injection library
+  get_it: ^8.0.3
+  injectable: ^2.3.0
+  dartz: ^0.10.1
+
+dev_dependencies:
+  build_runner: '>=2.3.0 <4.0.0'
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  injectable_generator: ^2.4.2
+  auto_route_generator: ^10.1.0
+  flutter_gen_runner: ^5.3.1
+  json_serializable: ^6.7.1
+  hive_ce_generator: ^1.10.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/svg/
+    - assets/mock/
+
+flutter_gen:
+  integrations:
+    flutter_svg: true

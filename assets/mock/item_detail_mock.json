@@ -1,0 +1,48 @@
+{
+  "id": 145,
+  "name": "Springbank 1992 #1234 ",
+  "stock": 138,
+  "image": "assets/images/wine_bottle.png",
+  "age": 18,
+  "detail": {
+    "distillery": "Text",
+    "region": "Europe",
+    "type": "White",
+    "age_statement": "Text",
+    "filled": "Text",
+    "bottled": "Text",
+    "cask_number": "Cask Number",
+    "abv": "N/A",
+    "size": "N/A",
+    "finish": "N/A"
+  },
+  "testing_note": [
+    {
+      "demo_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "tester": "New tester",
+      "nose": [
+        "Look nice",
+        "Hmm..."
+      ],
+      "palate": [
+        "Nothing to say",
+        "A bit pale"
+      ],
+      "finish": [
+        "Good",
+        "But not that good"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "label": "Label",
+      "title": "History Title",
+      "desc": "History description",
+      "attachments": [
+        "",
+        ""
+      ]
+    }
+  ]
+}
