@@ -1,16 +1,11 @@
 # pixelfield
 
-A new Flutter project.
+A quick demo app for Pixel Field entry test
 
-## Getting Started
+## Note
 
-This project is a starting point for a Flutter application.
+- This project is structured base on TDD clean architecture, which have 3 layers of each features: data, domain and ui (presentation).
 
-A few resources to get you started if this is your first Flutter project:
+- This project is using Hive as local database, get_it as dependency injection, Cubit as state management, freezed as Data class model generator.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- As you will notice, the Product Detail page is not completed, I find the nested tab bar view is a bit challenging which I take more than 1 day and cannot solve it. The rest of the project is followed requirements.
